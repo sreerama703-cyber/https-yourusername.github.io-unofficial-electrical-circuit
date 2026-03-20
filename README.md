@@ -1,18 +1,4 @@
-# https-yourusername.github.io-unofficial-electrical-circuit
-unofficial circuit
-<!DOCTYPE html><html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Unofficial Electrical Circuit</title>
-<style>
-body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#020617;color:white}
-header{background:#0f172a;padding:18px;text-align:center;font-size:26px;font-weight:bold}
-.container{padding:20px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px}
-.card{background:#1e293b;border-radius:12px;padding:15px;box-shadow:0 6px 12px rgba(0,0,0,0.4)}
-.card h3{margin-top:0}
-button{background:#22c55e;border:none;padding:10px 14px;border-radius:8px;color:white;cursor:pointer}
+
 button:hover{background:#16a34a}
 .viewer{margin-top:25px;background:#020617;border-radius:12px;padding:15px}
 iframe{width:100%;height:420px;border:none;border-radius:10px}
@@ -57,34 +43,4 @@ iframe{width:100%;height:420px;border:none;border-radius:10px}
 <div class="comp">LCD1602 Display</div>
 <div class="comp">Servo Motor SG90</div>
 <div class="comp">4x4 Keypad</div>
-<div class="comp">Relay Module</div>
-<div class="comp">IR Receiver</div>
-<div class="comp">LEDs</div>
-<div class="comp">Resistors</div>
-<div class="comp">Breadboard</div>
-<div class="comp">Jumper Wires</div>
-</div></div><script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script><script>
-function loadSim(url){
- document.getElementById('simFrame').src=url;
-}
-
-const scene=new THREE.Scene();
-const camera=new THREE.PerspectiveCamera(75,window.innerWidth/350,0.1,1000);
-const renderer=new THREE.WebGLRenderer({canvas:document.getElementById('threeCanvas'),alpha:true});
-renderer.setSize(window.innerWidth,350);
-
-const geometry=new THREE.BoxGeometry(2,0.3,3);
-const material=new THREE.MeshNormalMaterial();
-const board=new THREE.Mesh(geometry,material);
-scene.add(board);
-
-camera.position.z=4;
-
-function animate(){
-requestAnimationFrame(animate);
-board.rotation.y+=0.01;
-renderer.render(scene,camera);
-}
-animate();
-</script></body>
-</html>![1000031760](https://github.com/user-attachments/assets/7f1b3dcd-a445-48ba-8e4b-13ae3edb60f4)
+<div class="comp">Relay 
